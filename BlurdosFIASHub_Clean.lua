@@ -1,10 +1,5 @@
--- BlurdosFIASHub deobfuscated source
--- Recovered from the obfuscated BlurdosFIASHub: the obfuscation layer was decoy
--- functions and one escape-encoded string; this is the real script, formatted.
--- Behavior is unchanged from the original. Loads the Orion UI library from GitHub.
-
 local OrionLib =
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/shlexware/Orion/main/source"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/smaxkk5ive/Blurdo-Hub-Fight-in-a-School/main/orion_source.lua"))()
 local Window = OrionLib:MakeWindow({
     Name = "Fight in a School Hub (Made by blurdo)",
     HidePremium = false,
